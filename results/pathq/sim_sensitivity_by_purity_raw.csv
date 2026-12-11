@@ -1,0 +1,141 @@
+seed,model,purity,sens_at_95spec
+0,LR | 8 pathway scores,0.01,0.1111111111111111
+0,LR | 8 pathway scores,0.02,0.25
+0,LR | 8 pathway scores,0.05,0.5
+0,LR | 8 pathway scores,0.1,0.5
+0,LR | 8 pathway scores,0.25,0.6666666666666666
+0,LR | 8 pathway scores,0.5,0.8888888888888888
+0,LR | 8 pathway scores,1.0,1.0
+0,LR | blind PCA-8 of genes,0.01,0.0
+0,LR | blind PCA-8 of genes,0.02,0.375
+0,LR | blind PCA-8 of genes,0.05,0.25
+0,LR | blind PCA-8 of genes,0.1,0.25
+0,LR | blind PCA-8 of genes,0.25,0.5555555555555556
+0,LR | blind PCA-8 of genes,0.5,1.0
+0,LR | blind PCA-8 of genes,1.0,1.0
+0,LR | all genes,0.01,0.1111111111111111
+0,LR | all genes,0.02,0.0
+0,LR | all genes,0.05,0.125
+0,LR | all genes,0.1,0.375
+0,LR | all genes,0.25,0.7777777777777778
+0,LR | all genes,0.5,0.8888888888888888
+0,LR | all genes,1.0,1.0
+0,PathQ | bio-graph,0.01,0.1111111111111111
+0,PathQ | bio-graph,0.02,0.25
+0,PathQ | bio-graph,0.05,0.25
+0,PathQ | bio-graph,0.1,0.5
+0,PathQ | bio-graph,0.25,0.5555555555555556
+0,PathQ | bio-graph,0.5,0.7777777777777778
+0,PathQ | bio-graph,1.0,1.0
+0,PathQ | no entanglement,0.01,0.1111111111111111
+0,PathQ | no entanglement,0.02,0.375
+0,PathQ | no entanglement,0.05,0.25
+0,PathQ | no entanglement,0.1,0.375
+0,PathQ | no entanglement,0.25,0.6666666666666666
+0,PathQ | no entanglement,0.5,0.8888888888888888
+0,PathQ | no entanglement,1.0,1.0
+1,LR | 8 pathway scores,0.01,0.25
+1,LR | 8 pathway scores,0.02,0.125
+1,LR | 8 pathway scores,0.05,0.0
+1,LR | 8 pathway scores,0.1,0.2222222222222222
+1,LR | 8 pathway scores,0.25,0.6666666666666666
+1,LR | 8 pathway scores,0.5,1.0
+1,LR | 8 pathway scores,1.0,1.0
+1,LR | blind PCA-8 of genes,0.01,0.125
+1,LR | blind PCA-8 of genes,0.02,0.125
+1,LR | blind PCA-8 of genes,0.05,0.0
+1,LR | blind PCA-8 of genes,0.1,0.4444444444444444
+1,LR | blind PCA-8 of genes,0.25,0.5555555555555556
+1,LR | blind PCA-8 of genes,0.5,0.8888888888888888
+1,LR | blind PCA-8 of genes,1.0,1.0
+1,LR | all genes,0.01,0.25
+1,LR | all genes,0.02,0.0
+1,LR | all genes,0.05,0.0
+1,LR | all genes,0.1,0.2222222222222222
+1,LR | all genes,0.25,0.7777777777777778
+1,LR | all genes,0.5,1.0
+1,LR | all genes,1.0,1.0
+1,PathQ | bio-graph,0.01,0.25
+1,PathQ | bio-graph,0.02,0.125
+1,PathQ | bio-graph,0.05,0.0
+1,PathQ | bio-graph,0.1,0.3333333333333333
+1,PathQ | bio-graph,0.25,0.7777777777777778
+1,PathQ | bio-graph,0.5,0.8888888888888888
+1,PathQ | bio-graph,1.0,1.0
+1,PathQ | no entanglement,0.01,0.25
+1,PathQ | no entanglement,0.02,0.125
+1,PathQ | no entanglement,0.05,0.0
+1,PathQ | no entanglement,0.1,0.2222222222222222
+1,PathQ | no entanglement,0.25,0.5555555555555556
+1,PathQ | no entanglement,0.5,0.8888888888888888
+1,PathQ | no entanglement,1.0,1.0
+2,LR | 8 pathway scores,0.01,0.0
+2,LR | 8 pathway scores,0.02,0.0
+2,LR | 8 pathway scores,0.05,0.125
+2,LR | 8 pathway scores,0.1,0.125
+2,LR | 8 pathway scores,0.25,0.25
+2,LR | 8 pathway scores,0.5,0.8888888888888888
+2,LR | 8 pathway scores,1.0,0.8888888888888888
+2,LR | blind PCA-8 of genes,0.01,0.0
+2,LR | blind PCA-8 of genes,0.02,0.0
+2,LR | blind PCA-8 of genes,0.05,0.25
+2,LR | blind PCA-8 of genes,0.1,0.25
+2,LR | blind PCA-8 of genes,0.25,0.5
+2,LR | blind PCA-8 of genes,0.5,0.8888888888888888
+2,LR | blind PCA-8 of genes,1.0,0.8888888888888888
+2,LR | all genes,0.01,0.0
+2,LR | all genes,0.02,0.0
+2,LR | all genes,0.05,0.125
+2,LR | all genes,0.1,0.125
+2,LR | all genes,0.25,0.375
+2,LR | all genes,0.5,0.8888888888888888
+2,LR | all genes,1.0,0.8888888888888888
+2,PathQ | bio-graph,0.01,0.0
+2,PathQ | bio-graph,0.02,0.0
+2,PathQ | bio-graph,0.05,0.125
+2,PathQ | bio-graph,0.1,0.125
+2,PathQ | bio-graph,0.25,0.375
+2,PathQ | bio-graph,0.5,0.7777777777777778
+2,PathQ | bio-graph,1.0,1.0
+2,PathQ | no entanglement,0.01,0.0
+2,PathQ | no entanglement,0.02,0.0
+2,PathQ | no entanglement,0.05,0.125
+2,PathQ | no entanglement,0.1,0.125
+2,PathQ | no entanglement,0.25,0.25
+2,PathQ | no entanglement,0.5,0.6666666666666666
+2,PathQ | no entanglement,1.0,0.8888888888888888
+3,LR | 8 pathway scores,0.01,0.0
+3,LR | 8 pathway scores,0.02,0.1111111111111111
+3,LR | 8 pathway scores,0.05,0.0
+3,LR | 8 pathway scores,0.1,0.0
+3,LR | 8 pathway scores,0.25,0.25
+3,LR | 8 pathway scores,0.5,0.625
+3,LR | 8 pathway scores,1.0,0.875
+3,LR | blind PCA-8 of genes,0.01,0.0
+3,LR | blind PCA-8 of genes,0.02,0.1111111111111111
+3,LR | blind PCA-8 of genes,0.05,0.0
+3,LR | blind PCA-8 of genes,0.1,0.0
+3,LR | blind PCA-8 of genes,0.25,0.5
+3,LR | blind PCA-8 of genes,0.5,0.75
+3,LR | blind PCA-8 of genes,1.0,0.875
+3,LR | all genes,0.01,0.0
+3,LR | all genes,0.02,0.0
+3,LR | all genes,0.05,0.0
+3,LR | all genes,0.1,0.0
+3,LR | all genes,0.25,0.5
+3,LR | all genes,0.5,0.875
+3,LR | all genes,1.0,1.0
+3,PathQ | bio-graph,0.01,0.0
+3,PathQ | bio-graph,0.02,0.1111111111111111
+3,PathQ | bio-graph,0.05,0.0
+3,PathQ | bio-graph,0.1,0.125
+3,PathQ | bio-graph,0.25,0.375
+3,PathQ | bio-graph,0.5,0.75
+3,PathQ | bio-graph,1.0,0.875
+3,PathQ | no entanglement,0.01,0.0
+3,PathQ | no entanglement,0.02,0.1111111111111111
+3,PathQ | no entanglement,0.05,0.0
+3,PathQ | no entanglement,0.1,0.0
+3,PathQ | no entanglement,0.25,0.25
+3,PathQ | no entanglement,0.5,0.625
+3,PathQ | no entanglement,1.0,0.875

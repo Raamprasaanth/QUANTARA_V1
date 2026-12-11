@@ -1,0 +1,54 @@
+[
+    {
+        "Model":"Classical Logistic Regression",
+        "Accuracy":0.9824561404,
+        "Sensitivity":0.9761904762,
+        "Specificity":0.9861111111,
+        "PPV":0.9761904762,
+        "NPV":0.9861111111,
+        "F1 Score":0.9761904762,
+        "Balanced Accuracy":0.9811507937,
+        "MCC":0.9623015873,
+        "ROC-AUC":0.9953703704,
+        "Confusion Matrix":[
+            [
+                41,
+                1
+            ],
+            [
+                1,
+                71
+            ]
+        ],
+        "Accuracy CI Lower":0.9561403509,
+        "Accuracy CI Upper":1.0,
+        "F1 CI Lower":0.9659746657,
+        "F1 CI Upper":1.0
+    },
+    {
+        "Model":"Hybrid Quantum V3 Logistic",
+        "Accuracy":0.9649122807,
+        "Sensitivity":0.9285714286,
+        "Specificity":0.9861111111,
+        "PPV":0.975,
+        "NPV":0.9594594595,
+        "F1 Score":0.9512195122,
+        "Balanced Accuracy":0.9573412698,
+        "MCC":0.9245181186,
+        "ROC-AUC":0.9930555556,
+        "Confusion Matrix":[
+            [
+                39,
+                3
+            ],
+            [
+                1,
+                71
+            ]
+        ],
+        "Accuracy CI Lower":0.9298245614,
+        "Accuracy CI Upper":0.9912280702,
+        "F1 CI Lower":0.9451973897,
+        "F1 CI Upper":0.9937888199
+    }
+]

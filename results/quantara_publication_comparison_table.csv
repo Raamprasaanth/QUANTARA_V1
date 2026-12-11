@@ -1,0 +1,7 @@
+Model,Type,Accuracy,Precision,Recall,F1-score,ROC-AUC,Balanced Accuracy,MCC,Sensitivity,Specificity,Training Time (seconds),Prediction Time (seconds),Samples per Second
+Classical Logistic Regression,Classical,0.982456,0.986111,0.986111,0.986111,0.99537,,,0.986111,,,0.017116,6660.43468
+Classical SVM,Classical,0.982456,0.986111,0.986111,0.986111,0.99504,,,0.986111,,,0.002413,47248.009889
+Classical Random Forest,Classical,0.947368,0.958333,0.958333,0.958333,0.993717,,,0.958333,,,,
+Hybrid Quantum V3 Logistic,Hybrid Quantum,0.964912,0.959459,0.986111,0.972603,0.993056,,,0.986111,,,0.308516,369.51034
+Hybrid Quantum V3 SVM,Hybrid Quantum,0.938596,0.945205,0.958333,0.951724,0.973214,,,0.958333,,,0.296357,384.670542
+QUANTARA V4 Trainable Hybrid,Trainable Hybrid Quantum,0.947368,0.958333,0.958333,0.958333,0.99041,0.943452,0.886905,0.958333,0.928571,1284.616616,,

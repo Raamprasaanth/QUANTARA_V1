@@ -1,0 +1,7 @@
+{
+    "total_parameter_change_norm": 7.323316679796783,
+    "quantum_parameter_change_norm": 4.33688083026344,
+    "classical_parameter_change_norm": 5.899149681977132,
+    "quantum_parameters_changed": true,
+    "classical_parameters_changed": true
+}

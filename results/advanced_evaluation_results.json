@@ -1,0 +1,20 @@
+[
+    {
+        "Model": "Logistic Regression",
+        "CV Mean Accuracy": 0.954339,
+        "CV Std": 0.018684,
+        "Test Accuracy": 0.982456
+    },
+    {
+        "Model": "SVM",
+        "CV Mean Accuracy": 0.913895,
+        "CV Std": 0.024397,
+        "Test Accuracy": 0.982456
+    },
+    {
+        "Model": "Random Forest",
+        "CV Mean Accuracy": 0.952569,
+        "CV Std": 0.013071,
+        "Test Accuracy": 0.947368
+    }
+]

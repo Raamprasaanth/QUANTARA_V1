@@ -1,0 +1,28 @@
+QUANTARA - third-party data and software notices
+================================================
+
+Code: MIT License (see LICENSE).
+
+Data shipped in this repository
+-------------------------------
+* Breast Cancer Wisconsin (Diagnostic) - data/raw/breast_cancer_raw.csv
+  Source: scikit-learn `load_breast_cancer` (UCI ML Repository).
+  Street, W.N., Wolberg, W.H., Mangasarian, O.L. (1993).
+
+* Golub leukaemia expression (ALL vs AML) - data/omics/golub_leukemia_expression_raw.csv.gz
+  Golub, T.R. et al. (1999) Science 286:531-537. Affymetrix HG-U95Av2.
+  Obtained from the GSEApy project test data (https://github.com/zqfang/GSEApy, MIT),
+  probes collapsed to gene symbols (mean).
+
+* MSigDB Hallmark gene sets v7.0 - data/omics/hallmark_h.all.v7.0.symbols.gmt
+  Liberzon, A. et al. (2015) Cell Systems 1:417-425.
+  Distributed by the Molecular Signatures Database (Broad Institute / UC San Diego).
+  Please review the MSigDB license terms (https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp)
+  before redistributing this file outside this project.
+
+* PathQ-Sim (src/pathq/simulator.py) generates SYNTHETIC data. It is not patient data.
+
+Disclaimer
+----------
+QUANTARA is research / decision-support software. It is NOT a medical device and
+must not be used for clinical diagnosis.

@@ -1,0 +1,16 @@
+# QUANTARA v5 - runtime requirements (versions match the environment the
+# original project was developed in; PennyLane 0.45.x is required because the
+# saved V3/V4 artifacts and the PathQ circuit were produced with it)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.8   # saved joblib artifacts were written with 1.9.x
+joblib>=1.4
+matplotlib>=3.8
+pennylane>=0.45,<0.46
+streamlit>=1.50
+shap>=0.51          # explainability of the classical baseline (Phase 1)
+pytest>=8.0         # tests (optional)
+# Optional, only for real quantum hardware (see docs/HARDWARE.md, UNTESTED):
+# pennylane-qiskit
+# qiskit-ibm-runtime

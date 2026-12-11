@@ -1,0 +1,50 @@
+[
+    {
+        "Model": "Classical Logistic Regression",
+        "Correct Predictions": 112,
+        "Total Samples": 114,
+        "Accuracy": 0.9824561403508771,
+        "Accuracy CI Lower 95%": 0.9382807541193635,
+        "Accuracy CI Upper 95%": 0.9951756823173447
+    },
+    {
+        "Model": "Classical Random Forest",
+        "Correct Predictions": 108,
+        "Total Samples": 114,
+        "Accuracy": 0.9473684210526315,
+        "Accuracy CI Lower 95%": 0.8899105252882654,
+        "Accuracy CI Upper 95%": 0.9756581703166821
+    },
+    {
+        "Model": "Classical SVM",
+        "Correct Predictions": 112,
+        "Total Samples": 114,
+        "Accuracy": 0.9824561403508771,
+        "Accuracy CI Lower 95%": 0.9382807541193635,
+        "Accuracy CI Upper 95%": 0.9951756823173447
+    },
+    {
+        "Model": "Hybrid Quantum V3 Logistic",
+        "Correct Predictions": 110,
+        "Total Samples": 114,
+        "Accuracy": 0.9649122807017544,
+        "Accuracy CI Lower 95%": 0.9132402851480909,
+        "Accuracy CI Upper 95%": 0.9862722808727371
+    },
+    {
+        "Model": "Hybrid Quantum V3 SVM",
+        "Correct Predictions": 106,
+        "Total Samples": 114,
+        "Accuracy": 0.9298245614035088,
+        "Accuracy CI Lower 95%": 0.8676097375135872,
+        "Accuracy CI Upper 95%": 0.9640150876754803
+    },
+    {
+        "Model": "QUANTARA V4 Trainable Hybrid",
+        "Correct Predictions": 108,
+        "Total Samples": 114,
+        "Accuracy": 0.9473684210526315,
+        "Accuracy CI Lower 95%": 0.8899105252882654,
+        "Accuracy CI Upper 95%": 0.9756581703166821
+    }
+]

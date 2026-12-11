@@ -1,0 +1,38 @@
+{
+    "timestamp": "2026-09-02T16:45:51.038647",
+    "total_models": 3,
+    "model_predictions": {
+        "Logistic Regression": {
+            "model": "Logistic Regression",
+            "prediction_code": 0,
+            "prediction": "Malignant",
+            "confidence": 0.9999999938818932,
+            "malignant_probability": 0.9999999938818932,
+            "benign_probability": 6.1181068423414845e-09
+        },
+        "SVM": {
+            "model": "SVM",
+            "prediction_code": 0,
+            "prediction": "Malignant",
+            "confidence": 0.9754550866841166,
+            "malignant_probability": 0.9754550866841166,
+            "benign_probability": 0.024544913315883366
+        },
+        "Random Forest": {
+            "model": "Random Forest",
+            "prediction_code": 0,
+            "prediction": "Malignant",
+            "confidence": 0.9566666666666667,
+            "malignant_probability": 0.9566666666666667,
+            "benign_probability": 0.043333333333333335
+        }
+    },
+    "ensemble_prediction": {
+        "model": "Ensemble Average",
+        "prediction_code": 0,
+        "prediction": "Malignant",
+        "confidence": 0.9773739157442255,
+        "malignant_probability": 0.9773739157442255,
+        "benign_probability": 0.022626084255774514
+    }
+}

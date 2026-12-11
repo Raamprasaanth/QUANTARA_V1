@@ -1,0 +1,48 @@
+{
+    "model": "QUANTARA V4 Trainable Hybrid",
+    "architecture": "PCA -> Trainable Variational Quantum Circuit -> Quantum Features -> Classical + Quantum Feature Fusion -> Trainable Classical Linear Head",
+    "configuration": {
+        "n_qubits": 4,
+        "n_layers": 3,
+        "epochs": 100,
+        "batch_size": 32,
+        "learning_rate": 0.03,
+        "l2_lambda": 0.0001,
+        "quantum_parameters": 36,
+        "classical_parameters": 8,
+        "bias_parameters": 1,
+        "total_trainable_parameters": 45
+    },
+    "metrics": {
+        "accuracy": 0.9473684210526315,
+        "precision": 0.9583333333333334,
+        "recall": 0.9583333333333334,
+        "f1_score": 0.9583333333333334,
+        "roc_auc": 0.9904100529100529,
+        "balanced_accuracy": 0.9434523809523809,
+        "mcc": 0.8869047619047619,
+        "sensitivity": 0.9583333333333334,
+        "specificity": 0.9285714285714286,
+        "ppv": 0.9583333333333334,
+        "npv": 0.9285714285714286,
+        "training_time_seconds": 1284.6166155338287
+    },
+    "confusion_matrix": [
+        [
+            39,
+            3
+        ],
+        [
+            3,
+            69
+        ]
+    ],
+    "parameter_learning": {
+        "total_parameter_change_norm": 7.323316679796783,
+        "quantum_parameter_change_norm": 4.33688083026344,
+        "classical_parameter_change_norm": 5.899149681977132,
+        "quantum_parameters_changed": true,
+        "classical_parameters_changed": true
+    },
+    "training_time_seconds": 1284.6166155338287
+}

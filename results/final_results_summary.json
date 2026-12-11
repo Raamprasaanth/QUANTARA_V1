@@ -1,0 +1,63 @@
+{
+    "project": "QUANTARA",
+    "best_overall_model": {
+        "model": "Classical Logistic Regression",
+        "accuracy": 0.9825,
+        "roc_auc": 0.9954
+    },
+    "best_quantum_hybrid_model": {
+        "model": "Hybrid Quantum V3",
+        "accuracy": 0.9561,
+        "roc_auc": 0.9894
+    },
+    "all_models": [
+        {
+            "model": "Classical Logistic Regression",
+            "accuracy": 0.9825,
+            "precision": 0.9861,
+            "recall": 0.9861,
+            "f1_score": 0.9861,
+            "roc_auc": 0.9954
+        },
+        {
+            "model": "Classical SVM",
+            "accuracy": 0.9825,
+            "precision": 0.9861,
+            "recall": 0.9861,
+            "f1_score": 0.9861,
+            "roc_auc": 0.995
+        },
+        {
+            "model": "Hybrid Quantum V3",
+            "accuracy": 0.9561,
+            "precision": 0.9467,
+            "recall": 0.9861,
+            "f1_score": 0.966,
+            "roc_auc": 0.9894
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.9474,
+            "precision": 0.9583,
+            "recall": 0.9583,
+            "f1_score": 0.9583,
+            "roc_auc": 0.9937
+        },
+        {
+            "model": "Hybrid Quantum V2",
+            "accuracy": 0.7456,
+            "precision": 0.759,
+            "recall": 0.875,
+            "f1_score": 0.8129,
+            "roc_auc": 0.7655
+        },
+        {
+            "model": "Quantum VQC v1",
+            "accuracy": 0.6228,
+            "precision": 0.6986,
+            "recall": 0.7083,
+            "f1_score": 0.7034,
+            "roc_auc": 0.5701
+        }
+    ]
+}

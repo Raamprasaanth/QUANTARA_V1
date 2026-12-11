@@ -1,0 +1,11 @@
+Model A,Model B,Samples,Model A Accuracy,Model B Accuracy,Accuracy Difference,n11 Both Correct,n10 A Correct B Incorrect,n01 A Incorrect B Correct,n00 Both Incorrect,Discordant Pairs,McNemar Statistic,Exact p-value,Statistically Significant,Better Accuracy Model,Holm Adjusted p-value,Significant After Holm Correction
+Classical Logistic Regression,Classical SVM,114,0.9824561403508772,0.9824561403508772,0.0,112,0,0,2,0,0.0,1.0,False,Tie,1.0,False
+Classical Logistic Regression,Classical Random Forest,114,0.9824561403508772,0.9473684210526316,0.0350877192982456,108,4,0,2,4,2.25,0.125,False,Classical Logistic Regression,1.0,False
+Classical Logistic Regression,Hybrid Quantum V3 Logistic,114,0.9824561403508772,0.9649122807017544,0.0175438596491227,110,2,0,2,2,0.5,0.5,False,Classical Logistic Regression,1.0,False
+Classical Logistic Regression,Hybrid Quantum V3 SVM,114,0.9824561403508772,0.9298245614035088,0.0526315789473683,106,6,0,2,6,4.166666666666667,0.03125,True,Classical Logistic Regression,0.3125,False
+Classical Logistic Regression,QUANTARA V4 Trainable Hybrid,114,0.9824561403508772,0.9473684210526316,0.0350877192982456,108,4,0,2,4,2.25,0.125,False,Classical Logistic Regression,1.0,False
+Classical SVM,Hybrid Quantum V3 Logistic,114,0.9824561403508772,0.9649122807017544,0.0175438596491227,110,2,0,2,2,0.5,0.5,False,Classical SVM,1.0,False
+Classical SVM,Hybrid Quantum V3 SVM,114,0.9824561403508772,0.9298245614035088,0.0526315789473683,106,6,0,2,6,4.166666666666667,0.03125,True,Classical SVM,0.3125,False
+Classical SVM,QUANTARA V4 Trainable Hybrid,114,0.9824561403508772,0.9473684210526316,0.0350877192982456,108,4,0,2,4,2.25,0.125,False,Classical SVM,1.0,False
+Hybrid Quantum V3 Logistic,QUANTARA V4 Trainable Hybrid,114,0.9649122807017544,0.9473684210526316,0.0175438596491228,107,3,1,3,4,0.25,0.625,False,Hybrid Quantum V3 Logistic,1.0,False
+Hybrid Quantum V3 SVM,QUANTARA V4 Trainable Hybrid,114,0.9298245614035088,0.9473684210526316,-0.0175438596491227,104,2,4,4,6,0.1666666666666666,0.6875,False,QUANTARA V4 Trainable Hybrid,1.0,False

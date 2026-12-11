@@ -1,0 +1,21 @@
+seed,model,auc
+0,LR | 8 pathway scores,0.7740112994350283
+0,LR | blind PCA-8 of genes,0.7694915254237289
+0,LR | all genes,0.81045197740113
+0,PathQ | bio-graph,0.7112994350282486
+0,PathQ | no entanglement,0.7502824858757063
+1,LR | 8 pathway scores,0.7621468926553672
+1,LR | blind PCA-8 of genes,0.7415254237288135
+1,LR | all genes,0.7805084745762711
+1,PathQ | bio-graph,0.7485875706214689
+1,PathQ | no entanglement,0.7392655367231639
+2,LR | 8 pathway scores,0.7477401129943503
+2,LR | blind PCA-8 of genes,0.7466101694915254
+2,LR | all genes,0.7581920903954802
+2,PathQ | bio-graph,0.68954802259887
+2,PathQ | no entanglement,0.7028248587570621
+3,LR | 8 pathway scores,0.6805084745762712
+3,LR | blind PCA-8 of genes,0.693502824858757
+3,LR | all genes,0.7096045197740113
+3,PathQ | bio-graph,0.6742937853107345
+3,PathQ | no entanglement,0.6853107344632767

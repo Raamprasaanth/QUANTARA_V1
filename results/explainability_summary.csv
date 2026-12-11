@@ -1,0 +1,6 @@
+Metric,Value
+Model,Classical Logistic Regression
+Explained Samples,114
+Total Biomedical Features,30
+Most Important Feature,worst texture
+Top 5 Features,"worst texture, radius error, worst radius, worst area, worst concave points"

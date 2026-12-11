@@ -1,0 +1,4 @@
+Model,CV Mean Accuracy,CV Std,Test Accuracy
+Logistic Regression,0.954339,0.018684,0.982456
+SVM,0.913895,0.024397,0.982456
+Random Forest,0.952569,0.013071,0.947368

@@ -1,0 +1,42 @@
+[
+    {
+        "Model": "Classical Logistic Regression",
+        "Type": "Classical",
+        "Test Samples": 114,
+        "Prediction Time (seconds)": 0.017116000002715737,
+        "Samples per Second": 6660.434679943445,
+        "Accuracy": 0.9824561403508771
+    },
+    {
+        "Model": "Classical SVM",
+        "Type": "Classical",
+        "Test Samples": 114,
+        "Prediction Time (seconds)": 0.0024128000368364155,
+        "Samples per Second": 47248.00988874033,
+        "Accuracy": 0.9824561403508771
+    },
+    {
+        "Model": "Random Forest",
+        "Type": "Classical",
+        "Test Samples": 114,
+        "Prediction Time (seconds)": 0.04298269998980686,
+        "Samples per Second": 2652.2298512432803,
+        "Accuracy": 0.9473684210526315
+    },
+    {
+        "Model": "Hybrid Quantum V3 Logistic",
+        "Type": "Hybrid Quantum",
+        "Test Samples": 114,
+        "Prediction Time (seconds)": 0.30851639999309555,
+        "Samples per Second": 369.5103404634284,
+        "Accuracy": 0.9649122807017544
+    },
+    {
+        "Model": "Hybrid Quantum V3 SVM",
+        "Type": "Hybrid Quantum",
+        "Test Samples": 114,
+        "Prediction Time (seconds)": 0.29635749995941296,
+        "Samples per Second": 384.670541543955,
+        "Accuracy": 0.9385964912280702
+    }
+]

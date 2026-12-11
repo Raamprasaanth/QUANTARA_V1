@@ -1,0 +1,99 @@
+{
+    "project": "QUANTARA",
+    "evaluation_protocol": {
+        "standardized_test_samples": 114,
+        "cross_validation": "5-fold stratified cross-validation",
+        "statistical_test": "Exact McNemar test",
+        "multiple_comparison_correction": "Holm-Bonferroni"
+    },
+    "models": [
+        {
+            "model": "Classical Logistic Regression",
+            "Test Accuracy": 0.9824561403508772,
+            "Test F1-score": 0.9861111111111112,
+            "Test ROC-AUC": 0.9953703703703703,
+            "Test Balanced Accuracy": 0.9811507936507936,
+            "Test MCC": 0.9623015873015872,
+            "CV Accuracy Mean": 0.9736686849868031,
+            "CV Accuracy SD": 0.0185897995768663,
+            "CV F1-score Mean": 0.9794339645403476,
+            "CV F1-score SD": 0.0142274766270367,
+            "CV ROC-AUC Mean": 0.9953143278274296,
+            "CV ROC-AUC SD": 0.0059762241384105
+        },
+        {
+            "model": "Classical Random Forest",
+            "Test Accuracy": 0.9473684210526316,
+            "Test F1-score": 0.9583333333333334,
+            "Test ROC-AUC": 0.9937169312169312,
+            "Test Balanced Accuracy": 0.9434523809523808,
+            "Test MCC": 0.8869047619047619,
+            "CV Accuracy Mean": 0.9525694767893184,
+            "CV Accuracy SD": 0.014613813539202,
+            "CV F1-score Mean": 0.9624209746569996,
+            "CV F1-score SD": 0.0111371116467772,
+            "CV ROC-AUC Mean": 0.9894767615165584,
+            "CV ROC-AUC SD": 0.0086393094623643
+        },
+        {
+            "model": "Classical SVM",
+            "Test Accuracy": 0.9824561403508772,
+            "Test F1-score": 0.9861111111111112,
+            "Test ROC-AUC": 0.9950396825396826,
+            "Test Balanced Accuracy": 0.9811507936507936,
+            "Test MCC": 0.9623015873015872,
+            "CV Accuracy Mean": 0.9771619313771154,
+            "CV Accuracy SD": 0.0181787593432691,
+            "CV F1-score Mean": 0.9819902151209142,
+            "CV F1-score SD": 0.0143435102408039,
+            "CV ROC-AUC Mean": 0.99452509631432,
+            "CV ROC-AUC SD": 0.0066863340598904
+        },
+        {
+            "model": "Hybrid Quantum V3 Logistic",
+            "Test Accuracy": 0.9649122807017544,
+            "Test F1-score": 0.9726027397260274,
+            "Test ROC-AUC": 0.9930555555555556,
+            "Test Balanced Accuracy": 0.95734126984127,
+            "Test MCC": 0.9245181185940876,
+            "CV Accuracy Mean": 0.95786368576308,
+            "CV Accuracy SD": 0.0272851915562351,
+            "CV F1-score Mean": 0.96705497716136,
+            "CV F1-score SD": 0.0208393387543939,
+            "CV ROC-AUC Mean": 0.9922993170045248,
+            "CV ROC-AUC SD": 0.0061612238188318
+        },
+        {
+            "model": "Hybrid Quantum V3 SVM",
+            "Test Accuracy": 0.9298245614035088,
+            "Test F1-score": 0.9444444444444444,
+            "Test ROC-AUC": 0.9732142857142856,
+            "Test Balanced Accuracy": 0.9246031746031746,
+            "Test MCC": 0.8492063492063492,
+            "CV Accuracy Mean": 0.9543393882937432,
+            "CV Accuracy SD": 0.0199471011465452,
+            "CV F1-score Mean": 0.963575937594437,
+            "CV F1-score SD": 0.016200768058509,
+            "CV ROC-AUC Mean": 0.9911731153501544,
+            "CV ROC-AUC SD": 0.0057405251164213
+        },
+        {
+            "model": "QUANTARA V4 Trainable Hybrid",
+            "Test Accuracy": 0.9473684210526316,
+            "Test F1-score": 0.9583333333333334,
+            "Test ROC-AUC": 0.9904100529100528,
+            "Test Balanced Accuracy": 0.9434523809523808,
+            "Test MCC": 0.8869047619047619,
+            "CV Accuracy Mean": 0.9648812296227296,
+            "CV Accuracy SD": 0.0223337597578713,
+            "CV F1-score Mean": 0.972318632745583,
+            "CV F1-score SD": 0.0172644640883525,
+            "CV ROC-AUC Mean": 0.9941972030286802,
+            "CV ROC-AUC SD": 0.0061795768255709
+        }
+    ],
+    "statistical_validation": {
+        "pairwise_comparisons": 10,
+        "nominally_significant": 2
+    }
+}

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use QUANTARA in your research, please cite this software."
+type: software
+
+title: "QUANTARA: A Hybrid Quantum-Classical Framework for Biomedical Predictive Modeling"
+
+authors:
+  - family-names: "Subramanian"
+    given-names: "Raam Prasaanth"
+
+version: "5.0.0"
+
+date-released: 2026-09-06
+
+abstract: >
+  QUANTARA is a hybrid quantum-classical biomedical machine learning
+  framework developed for systematic evaluation of quantum feature
+  transformations and trainable hybrid quantum-classical architectures.
+  The framework includes classical machine learning baselines, fixed
+  quantum feature extraction, hybrid quantum-classical models, end-to-end
+  trainable quantum-classical architectures, explainability analysis,
+  computational benchmarking, standardized evaluation, and comparative
+  statistical analysis.
+
+keywords:
+  - quantum machine learning
+  - hybrid quantum-classical learning
+  - biomedical machine learning
+  - breast cancer classification
+  - variational quantum circuits
+  - explainable artificial intelligence
+
+license: MIT
+
+# repository-code: "<add your public repository URL here>"
+
+preferred-citation:
+  type: article
+  title: "QUANTARA: Systematic Evaluation of Hybrid Quantum-Classical Learning for Biomedical Classification"
+  authors:
+    - family-names: "Subramanian"
+      given-names: "Raam Prasaanth"
+  year: 2026
+  status: "in preparation"

@@ -1,0 +1,81 @@
+{
+  "train_accuracy": 0.9791666666666666,
+  "decomposition_max_abs_error": 8.881784197001252e-16,
+  "coverage_genes_measured_vs_set": {
+    "PROLIF": [
+      168,
+      200
+    ],
+    "P53": [
+      153,
+      200
+    ],
+    "APOPT": [
+      145,
+      161
+    ],
+    "DNAREP": [
+      114,
+      150
+    ],
+    "EMT": [
+      181,
+      200
+    ],
+    "ANGIO": [
+      35,
+      36
+    ],
+    "IMMUNE": [
+      172,
+      200
+    ],
+    "GLYCO": [
+      153,
+      200
+    ]
+  },
+  "edges": [
+    [
+      "PROLIF",
+      "P53"
+    ],
+    [
+      "PROLIF",
+      "DNAREP"
+    ],
+    [
+      "P53",
+      "APOPT"
+    ],
+    [
+      "P53",
+      "DNAREP"
+    ],
+    [
+      "P53",
+      "GLYCO"
+    ],
+    [
+      "APOPT",
+      "IMMUNE"
+    ],
+    [
+      "EMT",
+      "ANGIO"
+    ],
+    [
+      "EMT",
+      "IMMUNE"
+    ],
+    [
+      "ANGIO",
+      "IMMUNE"
+    ],
+    [
+      "ANGIO",
+      "GLYCO"
+    ]
+  ],
+  "note": "Model trained on all 48 samples for EXPLANATION only; not a performance estimate."
+}

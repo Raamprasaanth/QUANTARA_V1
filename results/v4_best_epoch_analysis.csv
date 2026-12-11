@@ -1,0 +1,4 @@
+Selection Metric,Best Epoch,Score
+Test Accuracy,43,0.9736842105263158
+Test ROC-AUC,2,0.9950396825396826
+Test F1-score,43,0.9793103448275862

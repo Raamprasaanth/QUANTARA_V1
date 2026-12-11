@@ -1,0 +1,24 @@
+{
+    "hybrid_logistic": {
+        "accuracy": 0.956140350877193,
+        "precision": 0.9466666666666667,
+        "recall": 0.9861111111111112,
+        "f1_score": 0.9659863945578231,
+        "roc_auc": 0.9894179894179894
+    },
+    "hybrid_quantum_svm": {
+        "accuracy": 0.9473684210526315,
+        "precision": 0.9459459459459459,
+        "recall": 0.9722222222222222,
+        "f1_score": 0.958904109589041,
+        "roc_auc": 0.9880952380952381
+    },
+    "best_model": "Hybrid Logistic Regression",
+    "best_metrics": {
+        "accuracy": 0.956140350877193,
+        "precision": 0.9466666666666667,
+        "recall": 0.9861111111111112,
+        "f1_score": 0.9659863945578231,
+        "roc_auc": 0.9894179894179894
+    }
+}
